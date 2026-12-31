@@ -1,0 +1,4 @@
+@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:400;src:url('@fontsource/manrope/files/manrope-cyrillic-400-normal.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:600;src:url('@fontsource/manrope/files/manrope-cyrillic-600-normal.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:400;src:url('@fontsource/manrope/files/manrope-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:600;src:url('@fontsource/manrope/files/manrope-latin-600-normal.woff2') format('woff2')}

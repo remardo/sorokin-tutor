@@ -1,0 +1,18 @@
+{
+  "name": "sorokin-tutor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5203",
+    "build": "vite build",
+    "test": "node --test src/core.test.js",
+    "prebuild": "node scripts/build-blog.mjs"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.2.8"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
